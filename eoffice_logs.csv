@@ -1,0 +1,251 @@
+file_type,priority,originating_department,days_pending,inter_dept_hops,document_complete,sla_days,sla_breached
+Public Grievance,High,Personnel,1,0,Yes,8,0
+Public Grievance,Low,Accounts,9,4,Yes,12,0
+Leave,Medium,Legal,12,4,Yes,7,1
+Leave,Medium,Technical,14,3,Yes,7,1
+Pension,Medium,Finance,12,5,Yes,12,0
+Leave,Low,Finance,12,5,Yes,9,1
+Establishment,Medium,Personnel,7,3,Yes,10,0
+Procurement,Medium,Accounts,13,2,No,15,0
+Establishment,Medium,Administration,6,2,Yes,10,0
+Public Grievance,Medium,Personnel,8,1,Yes,10,0
+Pension,Medium,Finance,1,0,Yes,12,0
+Finance,Medium,Finance,7,4,Yes,12,0
+Pension,Low,Technical,11,3,Yes,14,0
+Establishment,Medium,Finance,13,1,Yes,10,1
+Leave,Medium,Technical,7,3,Yes,7,0
+Pension,Medium,Administration,11,4,Yes,12,0
+Establishment,Low,Legal,10,3,No,12,0
+Procurement,Medium,Accounts,4,1,Yes,15,0
+Leave,Medium,Administration,13,4,No,7,1
+Finance,Low,Personnel,16,7,Yes,14,1
+Pension,Medium,Legal,17,2,Yes,12,1
+Leave,Medium,Administration,14,2,No,7,1
+Pension,Low,Accounts,3,1,Yes,14,0
+Public Grievance,Medium,Administration,7,3,Yes,10,0
+Pension,High,Personnel,7,1,Yes,10,0
+Leave,Low,Personnel,20,6,Yes,9,1
+Public Grievance,Medium,Accounts,14,3,Yes,10,1
+Finance,Medium,Finance,5,3,Yes,12,0
+Leave,Low,Finance,8,2,Yes,9,0
+Leave,Low,Technical,9,0,Yes,9,0
+Pension,Medium,Technical,11,2,No,12,0
+Establishment,Medium,Finance,13,2,Yes,10,1
+Finance,High,Technical,15,6,No,10,1
+Finance,Medium,Administration,3,2,Yes,12,0
+Procurement,Medium,Accounts,14,2,Yes,15,0
+Pension,Low,Accounts,18,5,Yes,14,1
+Public Grievance,Low,Personnel,17,0,Yes,12,1
+Finance,Low,Legal,15,6,No,14,1
+Establishment,Medium,Finance,12,4,Yes,10,1
+Leave,Medium,Finance,8,5,Yes,7,1
+Leave,High,Legal,11,5,Yes,5,1
+Public Grievance,High,Administration,16,2,Yes,8,1
+Leave,High,Administration,9,2,Yes,5,1
+Leave,High,Accounts,13,3,No,5,1
+Finance,Low,Legal,9,3,Yes,14,0
+Leave,Medium,Administration,11,2,Yes,7,1
+Public Grievance,High,Legal,5,1,Yes,8,0
+Establishment,High,Technical,11,2,Yes,8,1
+Establishment,Medium,Personnel,5,2,Yes,10,0
+Finance,Medium,Administration,14,2,Yes,12,1
+Establishment,Medium,Personnel,12,2,No,10,1
+Leave,Low,Technical,9,2,Yes,9,0
+Pension,Medium,Legal,3,0,Yes,12,0
+Procurement,Medium,Finance,7,3,Yes,15,0
+Pension,Medium,Personnel,9,6,Yes,12,0
+Leave,Low,Personnel,11,1,No,9,1
+Leave,Medium,Technical,6,3,Yes,7,0
+Pension,High,Finance,15,5,No,10,1
+Procurement,Low,Technical,20,5,Yes,17,1
+Leave,Medium,Personnel,3,1,Yes,7,0
+Leave,Low,Personnel,5,2,Yes,9,0
+Establishment,Medium,Finance,3,1,Yes,10,0
+Procurement,Medium,Legal,8,5,Yes,15,0
+Finance,Medium,Legal,5,1,Yes,12,0
+Pension,Medium,Accounts,16,4,Yes,12,1
+Finance,Medium,Finance,25,3,No,12,1
+Establishment,High,Legal,9,4,No,8,1
+Public Grievance,Medium,Personnel,13,5,No,10,1
+Finance,Low,Accounts,3,0,Yes,14,0
+Public Grievance,Medium,Technical,10,3,No,10,0
+Finance,Medium,Accounts,3,0,Yes,12,0
+Establishment,Low,Administration,10,3,No,12,0
+Procurement,Low,Personnel,10,4,Yes,17,0
+Establishment,High,Legal,8,3,Yes,8,0
+Leave,Low,Accounts,5,2,Yes,9,0
+Establishment,Low,Finance,15,2,No,12,1
+Public Grievance,Medium,Finance,7,1,Yes,10,0
+Procurement,Medium,Personnel,8,4,Yes,15,0
+Establishment,Medium,Finance,8,3,No,10,0
+Leave,Low,Administration,8,2,Yes,9,0
+Pension,Medium,Technical,7,2,Yes,12,0
+Finance,Low,Administration,8,2,Yes,14,0
+Procurement,Low,Finance,13,2,Yes,17,0
+Pension,Medium,Finance,4,0,Yes,12,0
+Leave,Low,Legal,6,2,Yes,9,0
+Leave,High,Finance,7,2,Yes,5,1
+Pension,High,Legal,12,4,Yes,10,1
+Leave,Low,Personnel,5,0,Yes,9,0
+Public Grievance,Low,Finance,14,2,No,12,1
+Leave,Medium,Technical,9,1,No,7,1
+Establishment,High,Accounts,10,3,No,8,1
+Procurement,Medium,Administration,15,1,No,15,0
+Finance,Medium,Legal,8,3,Yes,12,0
+Pension,Medium,Finance,10,3,Yes,12,0
+Public Grievance,High,Accounts,4,3,Yes,8,0
+Finance,Medium,Administration,8,4,Yes,12,0
+Public Grievance,Low,Personnel,18,0,Yes,12,1
+Public Grievance,High,Administration,13,3,Yes,8,1
+Pension,Medium,Administration,8,1,Yes,12,0
+Finance,Low,Finance,7,3,Yes,14,0
+Pension,Low,Accounts,10,3,Yes,14,0
+Public Grievance,High,Finance,15,4,No,8,1
+Establishment,High,Accounts,6,1,Yes,8,0
+Finance,Medium,Administration,7,1,Yes,12,0
+Public Grievance,High,Administration,6,1,Yes,8,0
+Leave,Medium,Finance,12,4,Yes,7,1
+Procurement,High,Finance,15,4,No,13,1
+Leave,Low,Administration,17,3,No,9,1
+Procurement,Low,Legal,15,3,No,17,0
+Procurement,High,Administration,9,2,Yes,13,0
+Leave,Medium,Legal,9,4,Yes,7,1
+Finance,Low,Accounts,7,1,Yes,14,0
+Pension,Low,Administration,12,3,Yes,14,0
+Leave,Medium,Legal,6,1,No,7,0
+Public Grievance,Medium,Finance,14,2,Yes,10,1
+Establishment,Medium,Legal,7,3,Yes,10,0
+Leave,Medium,Technical,2,1,Yes,7,0
+Public Grievance,High,Administration,5,1,Yes,8,0
+Procurement,High,Finance,9,4,Yes,13,0
+Finance,Medium,Technical,3,0,Yes,12,0
+Establishment,High,Accounts,13,3,No,8,1
+Procurement,High,Accounts,25,7,No,13,1
+Procurement,Medium,Finance,8,3,Yes,15,0
+Public Grievance,High,Finance,5,1,Yes,8,0
+Procurement,Medium,Legal,6,2,Yes,15,0
+Procurement,High,Administration,9,1,Yes,13,0
+Establishment,Medium,Finance,10,3,Yes,10,0
+Procurement,Medium,Personnel,7,0,Yes,15,0
+Public Grievance,High,Technical,7,3,Yes,8,0
+Finance,Low,Technical,10,1,Yes,14,0
+Pension,Low,Legal,4,2,Yes,14,0
+Establishment,High,Technical,7,2,Yes,8,0
+Public Grievance,Medium,Technical,9,2,Yes,10,0
+Leave,High,Accounts,10,2,Yes,5,1
+Finance,High,Legal,3,2,Yes,10,0
+Establishment,High,Legal,3,0,Yes,8,0
+Pension,Medium,Personnel,10,3,Yes,12,0
+Establishment,Medium,Finance,1,0,Yes,10,0
+Establishment,High,Technical,19,2,Yes,8,1
+Procurement,Medium,Finance,1,0,Yes,15,0
+Leave,High,Administration,21,1,Yes,5,1
+Establishment,Low,Administration,9,2,No,12,0
+Establishment,High,Accounts,11,3,Yes,8,1
+Finance,Medium,Administration,7,2,Yes,12,0
+Establishment,Low,Accounts,13,0,Yes,12,1
+Procurement,Medium,Administration,14,4,Yes,15,0
+Pension,Medium,Finance,5,2,Yes,12,0
+Pension,Low,Personnel,14,4,Yes,14,0
+Finance,High,Legal,3,0,Yes,10,0
+Establishment,Low,Accounts,11,3,Yes,12,0
+Finance,Medium,Legal,8,2,Yes,12,0
+Finance,High,Accounts,11,3,Yes,10,1
+Establishment,Medium,Personnel,11,2,Yes,10,1
+Procurement,Low,Legal,13,1,No,17,0
+Public Grievance,Medium,Personnel,11,1,Yes,10,1
+Procurement,Low,Administration,12,1,Yes,17,0
+Public Grievance,Low,Accounts,12,3,Yes,12,0
+Finance,High,Legal,11,3,Yes,10,1
+Leave,High,Finance,7,3,Yes,5,1
+Finance,Low,Administration,16,2,Yes,14,1
+Public Grievance,High,Administration,13,2,No,8,1
+Finance,High,Legal,3,2,Yes,10,0
+Leave,Medium,Technical,9,2,Yes,7,1
+Finance,Low,Administration,10,3,Yes,14,0
+Procurement,High,Administration,22,2,Yes,13,1
+Finance,Low,Personnel,13,1,Yes,14,0
+Public Grievance,Low,Administration,13,3,Yes,12,1
+Finance,Low,Personnel,16,3,Yes,14,1
+Leave,Low,Technical,22,0,Yes,9,1
+Finance,Medium,Personnel,11,5,Yes,12,0
+Establishment,High,Technical,6,4,Yes,8,0
+Leave,Low,Technical,6,3,Yes,9,0
+Procurement,Medium,Accounts,16,3,No,15,1
+Leave,Low,Finance,5,1,Yes,9,0
+Pension,Medium,Finance,14,2,Yes,12,1
+Pension,Medium,Technical,7,2,Yes,12,0
+Procurement,Low,Legal,22,8,Yes,17,1
+Leave,Medium,Accounts,21,3,Yes,7,1
+Public Grievance,High,Administration,21,4,No,8,1
+Procurement,Medium,Legal,3,1,Yes,15,0
+Pension,Medium,Administration,6,2,Yes,12,0
+Establishment,High,Legal,10,2,Yes,8,1
+Procurement,Medium,Technical,12,2,Yes,15,0
+Leave,Low,Technical,7,1,Yes,9,0
+Pension,Low,Finance,14,5,Yes,14,0
+Procurement,Medium,Finance,11,0,Yes,15,0
+Procurement,Low,Accounts,10,3,Yes,17,0
+Finance,Medium,Accounts,10,2,Yes,12,0
+Public Grievance,High,Administration,18,3,No,8,1
+Establishment,Medium,Finance,7,5,Yes,10,0
+Public Grievance,Low,Personnel,8,3,Yes,12,0
+Procurement,Medium,Finance,7,1,Yes,15,0
+Public Grievance,High,Technical,9,3,Yes,8,1
+Procurement,Medium,Legal,14,4,Yes,15,0
+Public Grievance,Low,Legal,12,2,Yes,12,0
+Leave,Medium,Administration,6,1,No,7,0
+Public Grievance,Low,Technical,10,2,Yes,12,0
+Public Grievance,Medium,Legal,13,3,Yes,10,1
+Public Grievance,Medium,Administration,6,4,Yes,10,0
+Leave,Low,Accounts,12,1,No,9,1
+Establishment,Medium,Administration,18,4,No,10,1
+Leave,Medium,Technical,8,1,Yes,7,1
+Public Grievance,Low,Personnel,5,1,Yes,12,0
+Procurement,Medium,Legal,6,4,Yes,15,0
+Public Grievance,Medium,Personnel,9,0,Yes,10,0
+Public Grievance,Low,Administration,21,4,No,12,1
+Pension,Medium,Legal,5,0,Yes,12,0
+Finance,Medium,Personnel,12,2,Yes,12,0
+Leave,Medium,Personnel,3,0,Yes,7,0
+Finance,Low,Accounts,9,2,Yes,14,0
+Finance,Medium,Legal,12,3,No,12,0
+Establishment,High,Personnel,18,5,No,8,1
+Procurement,High,Legal,15,4,No,13,1
+Pension,Medium,Accounts,7,2,Yes,12,0
+Finance,Low,Legal,11,1,Yes,14,0
+Establishment,Low,Accounts,4,0,Yes,12,0
+Public Grievance,Medium,Administration,11,1,Yes,10,1
+Leave,Low,Administration,17,2,No,9,1
+Public Grievance,High,Finance,3,2,Yes,8,0
+Procurement,Medium,Personnel,12,4,Yes,15,0
+Pension,Low,Personnel,10,1,Yes,14,0
+Public Grievance,High,Personnel,9,1,Yes,8,1
+Leave,High,Legal,17,3,No,5,1
+Public Grievance,Low,Technical,8,3,Yes,12,0
+Pension,Low,Legal,8,4,Yes,14,0
+Establishment,High,Finance,3,2,Yes,8,0
+Procurement,Medium,Finance,4,1,Yes,15,0
+Public Grievance,Medium,Administration,12,2,No,10,1
+Leave,Medium,Finance,4,1,Yes,7,0
+Establishment,Low,Administration,11,3,Yes,12,0
+Pension,High,Finance,8,2,Yes,10,0
+Pension,Low,Accounts,12,1,Yes,14,0
+Procurement,Medium,Technical,9,2,No,15,0
+Leave,Low,Technical,9,1,No,9,0
+Procurement,High,Administration,15,1,Yes,13,1
+Pension,Low,Accounts,8,4,Yes,14,0
+Procurement,Medium,Accounts,6,2,Yes,15,0
+Procurement,Medium,Legal,10,2,Yes,15,0
+Pension,High,Personnel,11,2,Yes,10,1
+Leave,Low,Accounts,6,1,Yes,9,0
+Public Grievance,High,Accounts,5,1,Yes,8,0
+Establishment,Low,Technical,9,2,No,12,0
+Procurement,Low,Technical,6,2,Yes,17,0
+Leave,Low,Administration,14,4,Yes,9,1
+Public Grievance,Medium,Accounts,17,3,Yes,10,1
+Leave,Medium,Legal,10,4,Yes,7,1
+Leave,Low,Personnel,10,2,Yes,9,1
+Procurement,Medium,Accounts,21,2,Yes,15,1
+Pension,Low,Accounts,17,4,No,14,1
+Public Grievance,Medium,Technical,7,1,Yes,10,0
